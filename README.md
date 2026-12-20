@@ -3,6 +3,7 @@
 Repository for the CAD and 3D Print files from various small projects.
 
 Details and instructions in the following posts:
+* Power Strip Holders: https://raphtronic.blogspot.com/2026/12/diy-wall-mounted-power-strip-holders-3d.html
 * Portable 0-40v Power Supply: https://raphtronic.blogspot.com/2026/10/always-needed-portable-power-supply-to.html
 * Cooler - Basic Parametric Model: https://raphtronic.blogspot.com/2026/08/diy-basic-parametric-cooler-3d-print.html
 * Simple Motor Torque Tester for JCF63: https://raphtronic.blogspot.com/2026/08/diy-simple-jcf63r-motor-torque-tester.html
@@ -33,6 +34,10 @@ Details and instructions in the following posts:
 Feel free to copy, remix, whatever (non-commercially)
 
 Happy printing to all !
+
+**Power Strip Holders**
+<img width="2022" height="1658" alt="CAD" src="https://github.com/user-attachments/assets/f2589bea-06f9-46d5-a9d5-b7608a7673d5" />
+<img width="2887" height="1489" alt="plates 2" src="https://github.com/user-attachments/assets/339b4a44-9913-44f4-ba6d-d6a4c021b5c8" />
 
 **Portable 0-40v Power Supply**
 <img width="1579" height="1330" alt="20261020_120540 crop 2" src="https://github.com/user-attachments/assets/6d2f8cf6-ec2b-4b52-a81b-05490f0ab7ce" />
