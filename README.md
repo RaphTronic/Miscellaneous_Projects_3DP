@@ -3,7 +3,7 @@
 Repository for the CAD and 3D Print files from various small projects.
 
 Details and instructions in the following posts:
-* Small Tools Extension for Pegboard Ring Holder: https://raphtronic.blogspot.com/2026/12/diy-small-tools-extension-for-pegboard.html
+* Small Tools Extension for Pegboard Ring Holder: 
 * Power Strip Holders: https://raphtronic.blogspot.com/2026/12/diy-wall-mounted-power-strip-holders-3d.html
 * Portable 0-40v Power Supply: https://raphtronic.blogspot.com/2026/10/always-needed-portable-power-supply-to.html
 * Cooler - Basic Parametric Model: https://raphtronic.blogspot.com/2026/08/diy-basic-parametric-cooler-3d-print.html
@@ -36,7 +36,7 @@ Feel free to copy, remix, whatever (non-commercially)
 
 Happy printing to all !
 
-**Small Tools Extension for Pegboard Ring Holder**
+**Small Tools Extension for Pegboard Ring Holder** https://raphtronic.blogspot.com/2026/12/diy-small-tools-extension-for-pegboard.html
 <img width="1220" height="1178" alt="20261228_090507 2" src="https://github.com/user-attachments/assets/f7b7e2b1-14fc-401c-9dfe-ed86d3bd08e2" />
 <img width="2149" height="1445" alt="plate" src="https://github.com/user-attachments/assets/e313ce2a-6db2-4051-a960-9b29f8545c5f" />
 
