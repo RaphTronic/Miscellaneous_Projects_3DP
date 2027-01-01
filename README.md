@@ -8,6 +8,10 @@ Feel free to copy, remix, whatever (non-commercially)
 
 Happy printing to all !
 
+**Simple Motor Torque Tester for 700 & 800 Motor Series** https://raphtronic.blogspot.com/2027/01/diy-simple-torque-tester-for-700-800.html
+<img width="2154" height="1698" alt="775 895 montage" src="https://github.com/user-attachments/assets/c486f592-d447-4ed9-b25f-a2fdfa3899f3" />
+<img width="2825" height="1618" alt="plate 775 895" src="https://github.com/user-attachments/assets/3fa11220-cd35-477f-8342-086459c4116c" />
+
 **Small Tools Extension for Pegboard Ring Holder** https://raphtronic.blogspot.com/2026/12/diy-small-tools-extension-for-pegboard.html
 <img width="1220" height="1178" alt="20261228_090507 2" src="https://github.com/user-attachments/assets/f7b7e2b1-14fc-401c-9dfe-ed86d3bd08e2" />
 <img width="2149" height="1445" alt="plate" src="https://github.com/user-attachments/assets/e313ce2a-6db2-4051-a960-9b29f8545c5f" />
